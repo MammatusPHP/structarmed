@@ -1,0 +1,52 @@
+{
+  "name": "mammatus/structarmed",
+  "description": "🏛️ StructArmed preset, architectures, and rules for Mammatus applications",
+  "license": "MIT",
+  "require": {
+    "php": "^8.4",
+    "boundwize/structarmed": "^0.22.25",
+    "mammatus/cron-attributes": "^2.0.1",
+    "mammatus/cron-contracts": "^1.0.1",
+    "mammatus/queue-attributes": "^0.2.0",
+    "mammatus/queue-contracts": "^0.1.0",
+    "nikic/php-parser": "^5.10"
+  },
+  "require-dev": {
+    "wyrihaximus/makefiles": "^0.16.2",
+    "wyrihaximus/test-utilities": "^14.9.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "Mammatus\\StructArmed\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Mammatus\\Tests\\StructArmed\\": "tests/"
+    }
+  },
+  "config": {
+    "allow-plugins": {
+      "composer/package-versions-deprecated": true,
+      "dealerdirect/phpcodesniffer-composer-installer": true,
+      "ergebnis/composer-normalize": true,
+      "icanhazstring/composer-unused": true,
+      "infection/extension-installer": true,
+      "phpstan/extension-installer": true,
+      "wyrihaximus/makefiles": true,
+      "wyrihaximus/test-utilities": true
+    },
+    "platform": {
+      "php": "8.4.13"
+    },
+    "sort-packages": true
+  },
+  "scripts": {
+    "post-install-cmd": [
+      "make on-install-or-update || true"
+    ],
+    "post-update-cmd": [
+      "make on-install-or-update || true"
+    ]
+  }
+}

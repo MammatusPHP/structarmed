@@ -1,0 +1,13 @@
+parameters:
+	level: max
+	paths:
+		- ../../etc
+		- ../../src
+		- ../../tests
+	excludePaths:
+		# Fixtures hold the very code the rules exist to catch
+		- ../../tests/Fixtures
+	ergebnis:
+		noExtends:
+			classesAllowedToBeExtended:
+				- Boundwize\StructArmed\Rule\AbstractLayerAwareRule
